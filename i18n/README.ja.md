@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&color=111111&label=stars" alt="Stars">
-  <img src="https://img.shields.io/github/v/release/DietrichGebert/ponytail?style=flat-square&color=111111&label=release" alt="Release">
-  <img src="https://img.shields.io/npm/v/@dietrichgebert/ponytail?style=flat-square&color=111111&label=npm" alt="npm">
+  <img src="https://img.shields.io/github/stars/nguyenvanhop23032006-cmd/ponytail?style=flat-square&color=111111&label=stars" alt="Stars">
+  <img src="https://img.shields.io/github/v/release/nguyenvanhop23032006-cmd/ponytail?style=flat-square&color=111111&label=release" alt="Release">
+  <img src="https://img.shields.io/npm/v/@nguyenvanhop23032006-cmd/ponytail?style=flat-square&color=111111&label=npm" alt="npm">
   <img src="https://img.shields.io/badge/works%20with-20%20agents-111111?style=flat-square" alt="Works with 20 agents">
   <img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="MIT license">
 </p>
@@ -148,7 +148,7 @@ Ponytail はひとつのプロンプトだ：[`skills/ponytail/SKILL.md`](../ski
 **Claude Code**、二つのプロンプトに分けて：
 
 ```
-/plugin marketplace add DietrichGebert/ponytail
+/plugin marketplace add nguyenvanhop23032006-cmd/ponytail
 ```
 ```
 /plugin install ponytail@ponytail
@@ -157,7 +157,7 @@ Ponytail はひとつのプロンプトだ：[`skills/ponytail/SKILL.md`](../ski
 **Codex：**
 
 ```bash
-codex plugin marketplace add DietrichGebert/ponytail
+codex plugin marketplace add nguyenvanhop23032006-cmd/ponytail
 codex plugin add ponytail@ponytail
 ```
 
@@ -169,7 +169,7 @@ codex plugin add ponytail@ponytail
 
 毎セッション有効で、いくつかのコマンドがある（[コマンド](#commands)を参照）。`/ponytail ultra` は、コードベースに個人的に腹が立ったとき用だ。起動時とモード切り替え時に、現在のモードが表示される。
 
-ponytail は GitHub の `DietrichGebert/ponytail` か npm の `@dietrichgebert/ponytail` からだけインストールすること。`.exe` や `.dll` ファイルは決して含まれない。それを含むコピーは私のものではない。
+ponytail は GitHub の `nguyenvanhop23032006-cmd/ponytail` か npm の `@nguyenvanhop23032006-cmd/ponytail` からだけインストールすること。`.exe` や `.dll` ファイルは決して含まれない。それを含むコピーは私のものではない。
 
 <a id="commands"></a>
 ## コマンド
@@ -221,10 +221,10 @@ ponytail は GitHub の `DietrichGebert/ponytail` か npm の `@dietrichgebert/p
 
 ## スター履歴
 
-<a href="https://www.star-history.com/dietrichgebert/ponytail#history">
+<a href="https://www.star-history.com/nguyenvanhop23032006-cmd/ponytail#history">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nguyenvanhop23032006-cmd/ponytail&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=nguyenvanhop23032006-cmd/ponytail&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=nguyenvanhop23032006-cmd/ponytail&type=Date" />
  </picture>
 </a>
