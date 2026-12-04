@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&color=111111&label=stars" alt="Stars">
-  <img src="https://img.shields.io/github/v/release/DietrichGebert/ponytail?style=flat-square&color=111111&label=release" alt="Release">
-  <img src="https://img.shields.io/npm/v/@dietrichgebert/ponytail?style=flat-square&color=111111&label=npm" alt="npm">
+  <img src="https://img.shields.io/github/stars/nguyenvanhop23032006-cmd/ponytail?style=flat-square&color=111111&label=stars" alt="Stars">
+  <img src="https://img.shields.io/github/v/release/nguyenvanhop23032006-cmd/ponytail?style=flat-square&color=111111&label=release" alt="Release">
+  <img src="https://img.shields.io/npm/v/@nguyenvanhop23032006-cmd/ponytail?style=flat-square&color=111111&label=npm" alt="npm">
   <img src="https://img.shields.io/badge/works%20with-20%20agents-111111?style=flat-square" alt="Works with 20 agents">
   <img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="MIT license">
 </p>
@@ -148,7 +148,7 @@ Ponytail 就是一段提示词：[`skills/ponytail/SKILL.md`](../skills/ponytail
 **Claude Code**，分成两条提示：
 
 ```
-/plugin marketplace add DietrichGebert/ponytail
+/plugin marketplace add nguyenvanhop23032006-cmd/ponytail
 ```
 ```
 /plugin install ponytail@ponytail
@@ -157,7 +157,7 @@ Ponytail 就是一段提示词：[`skills/ponytail/SKILL.md`](../skills/ponytail
 **Codex：**
 
 ```bash
-codex plugin marketplace add DietrichGebert/ponytail
+codex plugin marketplace add nguyenvanhop23032006-cmd/ponytail
 codex plugin add ponytail@ponytail
 ```
 
@@ -169,7 +169,7 @@ codex plugin add ponytail@ponytail
 
 每个会话都会启用，另外有几个命令（见[命令](#commands)）。`/ponytail ultra` 是为代码库把你个人惹毛了的时候准备的。启动和切换模式时会显示当前模式。
 
-只从 GitHub 上的 `DietrichGebert/ponytail` 或 npm 上的 `@dietrichgebert/ponytail` 安装 ponytail。它从不包含 `.exe` 或 `.dll` 文件；包含这些文件的副本不是我的。
+只从 GitHub 上的 `nguyenvanhop23032006-cmd/ponytail` 或 npm 上的 `@nguyenvanhop23032006-cmd/ponytail` 安装 ponytail。它从不包含 `.exe` 或 `.dll` 文件；包含这些文件的副本不是我的。
 
 <a id="commands"></a>
 ## 命令
@@ -221,10 +221,10 @@ codex plugin add ponytail@ponytail
 
 ## Star 历史
 
-<a href="https://www.star-history.com/dietrichgebert/ponytail#history">
+<a href="https://www.star-history.com/nguyenvanhop23032006-cmd/ponytail#history">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nguyenvanhop23032006-cmd/ponytail&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=nguyenvanhop23032006-cmd/ponytail&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=nguyenvanhop23032006-cmd/ponytail&type=Date" />
  </picture>
 </a>

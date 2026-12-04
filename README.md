@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&color=111111&label=stars" alt="Stars">
-  <img src="https://img.shields.io/github/v/release/DietrichGebert/ponytail?style=flat-square&color=111111&label=release" alt="Release">
-  <img src="https://img.shields.io/npm/v/@dietrichgebert/ponytail?style=flat-square&color=111111&label=npm" alt="npm">
+  <img src="https://img.shields.io/github/stars/nguyenvanhop23032006-cmd/ponytail?style=flat-square&color=111111&label=stars" alt="Stars">
+  <img src="https://img.shields.io/github/v/release/nguyenvanhop23032006-cmd/ponytail?style=flat-square&color=111111&label=release" alt="Release">
+  <img src="https://img.shields.io/npm/v/@nguyenvanhop23032006-cmd/ponytail?style=flat-square&color=111111&label=npm" alt="npm">
   <img src="https://img.shields.io/badge/works%20with-20%20agents-111111?style=flat-square" alt="Works with 20 agents">
   <img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="MIT license">
 </p>
@@ -150,7 +150,7 @@ Ponytail is one prompt: [`skills/ponytail/SKILL.md`](skills/ponytail/SKILL.md). 
 **Claude Code**, as two separate prompts:
 
 ```
-/plugin marketplace add DietrichGebert/ponytail
+/plugin marketplace add nguyenvanhop23032006-cmd/ponytail
 ```
 ```
 /plugin install ponytail@ponytail
@@ -159,7 +159,7 @@ Ponytail is one prompt: [`skills/ponytail/SKILL.md`](skills/ponytail/SKILL.md). 
 **Codex:**
 
 ```bash
-codex plugin marketplace add DietrichGebert/ponytail
+codex plugin marketplace add nguyenvanhop23032006-cmd/ponytail
 codex plugin add ponytail@ponytail
 ```
 
@@ -171,7 +171,7 @@ That was it. He'd be proud. He won't say it.
 
 Active every session, with a handful of commands (see [Commands](#commands)). `/ponytail ultra` exists for when the codebase has wronged you personally. Startup and mode-change text shows the current mode.
 
-Only install ponytail from `DietrichGebert/ponytail` on GitHub or `@dietrichgebert/ponytail` on npm. It never ships `.exe` or `.dll` files; a copy that does is not mine.
+Only install ponytail from `nguyenvanhop23032006-cmd/ponytail` on GitHub or `@nguyenvanhop23032006-cmd/ponytail` on npm. It never ships `.exe` or `.dll` files; a copy that does is not mine.
 
 ## Commands
 
@@ -222,10 +222,10 @@ You know exactly why.
 
 ## Star History
 
-<a href="https://www.star-history.com/dietrichgebert/ponytail#history">
+<a href="https://www.star-history.com/nguyenvanhop23032006-cmd/ponytail#history">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nguyenvanhop23032006-cmd/ponytail&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=nguyenvanhop23032006-cmd/ponytail&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=nguyenvanhop23032006-cmd/ponytail&type=Date" />
  </picture>
 </a>
